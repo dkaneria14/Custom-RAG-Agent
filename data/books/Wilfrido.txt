@@ -1,0 +1,100 @@
+Here’s a parsed, **comprehensive professional profile** of **Wilfrido Perez** based on publicly available sources (including LinkedIn-related and professional profile summaries), since direct access to the LinkedIn page you shared was blocked by robots.txt:
+
+---
+
+### **📌 Full Name**
+
+**Wilfrido Perez** — Senior Technology Leader and Director (professional profile indicates this is the Wilfrido Perez whose LinkedIn you referenced). ([LinkedIn][1])
+
+---
+
+## **📍 Current Role**
+
+**Director, Application Development & Delivery**
+
+* Leading application development and delivery functions at **CIBC (Canadian Imperial Bank of Commerce)**, a major Canadian bank.
+* Focused on Advice Centre solutions and digital channel innovation across multiple lines of business.
+* Responsible for strategy, roadmaps, technical product ownership, vendor relationships, and team leadership (~20+ employees). ([Bold.pro][2])
+
+---
+
+## **💼 Professional Experience**
+
+### **CIBC (Canadian Imperial Bank of Commerce)**
+
+A leader in Canadian banking, providing retail and business financial services.
+
+1. **Director, Application Development & Delivery**
+   *Oct 2022 – Present*
+   – Technical product owner of Advice Centre front-line solutions.
+   – Designed modern data visualization tools with machine learning components.
+   – Accountable for remote contact centre technologies and strategic transformation.
+   – Oversees integration of SaaS and custom applications (Genesys CX, Salesforce, etc.).
+   – Leads team and vendor relationships; recipient of internal achievement award. ([Bold.pro][2])
+
+2. **Senior Manager, Contact Center Innovation**
+   *Jan 2018 – Sep 2022*
+   – Led business continuity, remote solutions, endpoint upgrades, and automation technologies.
+   – Implemented tools that generated significant operational savings.
+   – Managed teams of 30+ direct and indirect reports. ([Bold.pro][2])
+
+3. **Senior Manager, AC Desktop & Channel Integration**
+   *Jan 2012 – Dec 2017*
+   – Managed development/support of desktop and channel applications.
+   – Product owner for key enterprise platforms (.NET & J2EE stack).
+   – Oversaw integration of legacy and modern applications and peripherals. ([Bold.pro][2])
+
+4. **Manager, Advice Center Application Development**
+   *Mar 2010 – Dec 2011*
+   – Led development teams and ensured delivery of multiple applications. ([Bold.pro][2])
+
+5. **Technical Lead – Advisory Application Developer**
+   *Jan 2008 – Feb 2010*
+   – Designed/supported secure ASP.NET apps and SQL reporting services. ([Bold.pro][2])
+
+6. **Senior .NET Developer – Emphatica Inc.**
+   *Apr 2006 – Jan 2008*
+   – Built secure multilayer Windows/ASP.NET applications; delivered reporting engines. ([Bold.pro][2])
+
+---
+
+## **🎓 Education**
+
+* **MBA – Artificial Intelligence**
+  University of Fredericton *(Graduated Dec 2024)* — advanced studies in AI, machine learning & strategy. ([Bold.pro][2])
+
+* **B.Sc. in System Engineering**
+  Universidad de Oriente, Venezuela *(Completed 2000)* — foundational engineering education. ([Bold.pro][2])
+
+---
+
+## **🛠 Skills & Expertise**
+
+* Enterprise **application architecture & delivery**
+* **Technical product ownership** across SaaS and custom systems
+* **Data visualization & analytics** with Microsoft Power platform
+* **AI and machine learning advocacy**
+* **Vendor and stakeholder management**
+* **Team leadership & cross-functional collaboration**
+* Contact centre technologies (Genesys, Salesforce, Intradiem, etc.)
+* System integrations at enterprise scale (modern & legacy ecosystems) ([Bold.pro][2])
+
+---
+
+## **🏆 Accomplishments**
+
+* **CIBC 2022 Annual Achiever Award** — internal recognition for impact on business and technology. ([Bold.pro][2])
+
+---
+
+## **🌐 Languages**
+
+* **English** — Native or bilingual proficiency
+* **Spanish** — Native or bilingual proficiency ([Bold.pro][2])
+
+---
+
+## **📍 Other Publicly Visible Presence**
+
+Wilfrido Perez has shared professional posts and hiring activity on LinkedIn and has ~1,190+ followers on the platform, indicating active engagement with the tech community. ([linkedin.com][3])
+

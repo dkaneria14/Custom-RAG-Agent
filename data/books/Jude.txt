@@ -1,0 +1,72 @@
+Here’s a **structured summary of Jude Arokiam’s LinkedIn profile** that you can directly save into a `.txt` file for your RAG pipeline:
+
+---
+
+**Name:** Jude Arokiam
+**Current Role:** Technical Solution Delivery Lead at CIBC
+**Location:** Toronto, Ontario, Canada
+**Connections:** 329
+
+**About:**
+Experienced Teaching Assistant with a demonstrated history of working in the technology financial industry. Skilled in Python, Databases, C++, Agile Methodologies, and VBScript. Strong technology professional with a Bachelor’s Degree focused in Computer Science - Coop from University of Ontario Institute of Technology.
+
+**Experience:**
+
+1. **Technical Solution Delivery Lead**, CIBC
+
+   * May 2021 – Present (4 yrs 10 mos)
+   * Toronto, Ontario, Canada
+
+2. **Teaching Assistant**, Ontario Tech University
+
+   * Sep 2018 – Apr 2021 (2 yrs 8 mos)
+   * Oshawa, Ontario, Canada
+
+3. **Application Developer**, CIBC
+
+   * May 2019 – Aug 2019 (4 mos)
+   * Toronto, Canada Area
+
+4. **Technical Analyst**, CIBC
+
+   * May 2017 – Aug 2018 (1 yr 4 mos)
+   * Toronto, Canada Area
+
+5. **Computer Technician**, Techsource Canada
+
+   * May 2015 – Apr 2017 (2 yrs)
+   * Toronto, Canada Area
+
+**Education:**
+
+* **Bachelor’s Degree**, Computer Science - Coop, Ontario Tech University (2014 - 2019)
+* **Bachelor of Science (BS), Computer Science – International Exchange Program**, Nanyang Technological University Singapore (2016)
+
+**Licenses & Certifications:**
+
+* Splunk 8.2 Fundamentals Part 2 (Issued Oct 2021)
+* Splunk 7.x Fundamentals Part 1 (Issued Sep 2021)
+
+**Skills:**
+
+* Leadership
+* Data Analysis
+* Python, Databases, C++, VBScript, Agile Methodologies
+
+**Publications:**
+
+* *Automatically Predicting Bug Severity Early in the Development Process*, ICSE-NIER '20 (Jun 2020)
+
+**Honors & Awards:**
+
+* Top 10 Leading Innovator, Class of 2019 – The Logic
+* UOIT International Education Scholarship (UIES), 2016
+
+**Languages:**
+
+* English (Native or bilingual proficiency)
+* Chinese - Mandarin (Limited working proficiency)
+
+---
+
+If you want, I can **convert this into a ready-to-use `.txt` file in Python** so you can feed it directly into your RAG system. This will automate the process for all LinkedIn profiles. Do you want me to do that?
